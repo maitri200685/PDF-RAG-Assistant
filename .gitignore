@@ -131,18 +131,10 @@ checkpoints/
 
 
 # ==========================================
-# Uploaded Documents
-# ==========================================
-
-uploads/
-uploaded_files/
-*.pdf
-
-
-# ==========================================
 # UV / Project Configuration
 # ==========================================
 
 .python-version
 pyproject.toml
 uv.lock
+
